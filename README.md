@@ -1,8 +1,8 @@
 # Customer Shopping Behavior Analysis
 
-End-to-end analysis of 3,900 customer purchases to uncover spending patterns, customer segments, product preferences and subscription behavior. Built with **Python**, **PostgreSQL** and **Power BI**.
+End-to-end analysis of 3,900 customer purchases to uncover spending patterns, customer segments, product preferences and subscription behavior. Built with **Python**, **mySQL** and **Power BI**.
 
-![Customer Behavior Dashboard](dashboard.png)
+![Customer Behavior Dashboard]()
 
 ## Dataset
 - 3,900 rows, 18 columns
@@ -13,7 +13,7 @@ End-to-end analysis of 3,900 customer purchases to uncover spending patterns, cu
 
 ## Workflow
 1. **Python (pandas):** explored the data, filled missing review ratings with each category's median, renamed columns to snake_case, created `age_group` and `purchase_frequency_days`, dropped the redundant `promo_code_used`, and loaded the clean data into PostgreSQL.
-2. **SQL (PostgreSQL):** answered 10 business questions: revenue by gender and age group, discount usage, top-rated products, shipping comparison, subscriber spending, customer segmentation and top products per category.
+2. **SQL (MySQL):** answered 10 business questions: revenue by gender and age group, discount usage, top-rated products, shipping comparison, subscriber spending, customer segmentation and top products per category.
 3. **Power BI:** built an interactive dashboard with KPIs and filters for subscription status, gender, category and shipping type.
 
 ## Key Insights
