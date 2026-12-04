@@ -36,3 +36,9 @@ End-to-end analysis of 3,900 customer purchases to uncover spending patterns, cu
 
 ## Tools
 Python (pandas) · MySQL· Power BI
+
+
+
+https://github.com/user-attachments/assets/b804cc3b-14a6-4ea9-968d-3b768872aaf9
+
+
