@@ -17,6 +17,8 @@ End-to-end analysis of 3,900 customer purchases to uncover spending patterns, cu
 3. **Power BI:** built an interactive dashboard with KPIs and filters for subscription status, gender, category and shipping type.
 
 ## Key Insights
+
+
 - **Revenue:** $233K in total. Male customers bring in 68% of it, matching their share of customers.
 - **Subscriptions:** 27% of customers subscribe, but they spend about the same per order as non-subscribers ($59.49 vs $59.87).
 - **Loyalty:** 80% of customers are Loyal; only 83 are New.
