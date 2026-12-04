@@ -2,7 +2,7 @@
 
 End-to-end analysis of 3,900 customer purchases to uncover spending patterns, customer segments, product preferences and subscription behavior. Built with **Python**, **mySQL** and **Power BI**.
 
-![Customer Behavior Dashboard]()
+![Customer Behavior Dashboard](https://github.com/DiyaZahra/sales_analysis_dashboard/blob/main/dashboard.jpeg)
 
 ## Dataset
 - 3,900 rows, 18 columns
